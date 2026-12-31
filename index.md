@@ -2,15 +2,15 @@
 title: Arxiv Daily
 ---
 
-# Personalized Daily Arxiv Papers 12/30/2026
+# Personalized Daily Arxiv Papers 12/31/2026
 
-<time id="gptpa-last-update" datetime="2026-12-30T15:00:03.096464+00:00">Last update: 2026-12-30T15:00:03.096464+00:00</time>
+<time id="gptpa-last-update" datetime="2026-12-31T15:00:02.971037+00:00">Last update: 2026-12-31T15:00:02.971037+00:00</time>
 
 This project is adapted from [tatsu-lab/gpt_paper_assistant](https://github.com/tatsu-lab/gpt_paper_assistant). The source code of this project is at [Variante/gpt_paper_assistant](https://github.com/Variante/gpt_paper_assistant)
 
 About me on [Bilibili](https://space.bilibili.com/823532). Help keep the website running:
 
-<a href="https://www.buymeacoffee.com/Variante"><img src="https://img.buymeacoffee.com/button-api/?text=Help cover GPT cost&emoji=🍛&slug=Variante&button_colour=7c461e&font_colour=ffffff&font_family=Bree&outline_colour=000000&coffee_colour=FFDD00" /></a>
+<a href="https://www.buymeacoffee.com/Variante"><img src="https://img.buymeacoffee.com/button-api/?text=Help cover GPT cost&emoji=🥬&slug=Variante&button_colour=76721b&font_colour=ffffff&font_family=Bree&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
 
 <a id="topics"></a>
@@ -47,29 +47,20 @@ Paper selection prompt and criteria (jump to the section by clicking the link):
 <a id="topic-1"></a>
 
 ### Topic 1
-1000\. [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) [[more](#1000-keep-what-you-know-fix-as-you-go-evolving-vision-language-action-models-beyond-demonstrations)]  
-**Authors:** Mingxi Jiang, Zikang Chen, Xinran Yu, Yasutaka Narazaki, Ziying Song
+1000\. [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877) [[more](#1000-who-decides-the-next-move-phase-aware-decision-allocation-for-efficient-robot-use-agents)]  
+**Authors:** Jinghong Xu, Shengdong Du, Xiuwen Yi, ..., Yan Yang, Tianrui Li
 
-1001\. [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](https://arxiv.org/abs/2612.46840) [[more](#1001-instantwam-instant-world-action-model-via-asymmetric-one-step-decoding)]  
-**Authors:** Guiyi Wu, Siyuan Xu
+1001\. [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670) [[more](#1001-iclduo-dual-system-robotic-in-context-learning-via-human-to-robot-video-translation)]  
+**Authors:** Ziyu Wei, Ziqin Wang, Liyao Wang, ..., Zhigang Li, Si Liu
 
-1002\. [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953) [[more](#1002-recast-wam-rethinking-conditioning-and-supervision-targets-for-robust-world-action-modeling)]  
-**Authors:** Shubin Chen, Zhiyuan Liu, Zhihao Zhan, Jianhao Lai, Guangrun Wang
+1003\. [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) [[more](#1003-dual-sim-interlocked-physical-generative-world-simulator-for-robotic-manipulation)]  
+**Authors:** Chen Gao, Ke Jin, Yuhang Zheng, ..., Yue Liao, Shuicheng Yan
 
-1003\. [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) [[more](#1003-mixworld-sim-and-real-co-training-for-robotic-world-models)]  
-**Authors:** Lei Huang, Abhay Deshpande, Samuel M. Batema, ..., Zhengbo Zou, Dhruv Shah
+1006\. [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) [[more](#1006-visioncoder-reinforcing-physical-understanding-by-reconstructing-the-world-as-executable-code)]  
+**Authors:** Hongcheng Gao, Zelin Zheng, Alex Zhou, ..., Sihang Wu, Xiao He
 
-1005\. [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) [[more](#1005-worv-0-native-robot-control-with-memory-and-reasoning-from-simulated-demonstrations)]  
-**Authors:** Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, ..., Sunghwan Hong, Yunsung Lee
-
-1007\. [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) [[more](#1007-duorua-full-duplex-human-robot-interaction-while-acting)]  
-**Authors:** Yicheng Shi, Zhe Wu, Shiyuan Dong, ..., Fang Chen, Yan Wang
-
-1008\. [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) [[more](#1008-when-and-how-to-apply-visual-instructions-for-vision-language-action-models)]  
-**Authors:** Aleksander Wojsz, Franciszek Sobota, Marek Cygan, Markus Wulfmeier, Mateusz Wyszyński
-
-1009\. [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951) [[more](#1009-compworld-compositional-action-control-for-video-world-models)]  
-**Authors:** Xuyuan Xiong, Jiwen Yu, Yao Lai, ..., Pengfei Wan, Xihui Liu
+1008\. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) [[more](#1008-anthrovla-towards-human-like-whole-body-intelligence)]  
+**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, ..., He Wang, Li Yi
 
 
 Back to [[top](#topics)]
@@ -78,8 +69,8 @@ Back to [[top](#topics)]
 <a id="topic-2"></a>
 
 ### Topic 2
-2006\. [On JEPA Isotropy](https://arxiv.org/abs/2612.47036) [[more](#2006-on-jepa-isotropy)]  
-**Authors:** Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu
+2007\. [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) [[more](#2007-prediction-error-is-not-change-what-teaches-a-world-model-to-notice-that-the-world-changed)]  
+**Authors:** Shubh Garg, Divyansh Pandey, Kapil Wanaskar, ..., Gaytri Jena, Amit Sheth
 
 
 Back to [[top](#topics)]
@@ -96,8 +87,6 @@ Back to [[top](#topics)]
 <a id="topic-4"></a>
 
 ### Topic 4
-4010\. [Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/abs/2612.47136) [[more](#4010-grounding-video-understanding-in-4d-motion-evidence)]  
-**Authors:** Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, ..., Hui Ren, Heng Ji
 
 
 Back to [[top](#topics)]
@@ -106,8 +95,8 @@ Back to [[top](#topics)]
 <a id="topic-5"></a>
 
 ### Topic 5
-5004\. [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188) [[more](#5004-imagine-a-world-with-an-evolving-panoramic-memory)]  
-**Authors:** Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen
+5005\. [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) [[more](#5005-a-unified-3d-generation-model-for-the-agent-era)]  
+**Authors:** Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, ..., Yue Dong, Jiaolong Yang
 
 
 Back to [[top](#topics)]
@@ -116,6 +105,14 @@ Back to [[top](#topics)]
 <a id="topic-6"></a>
 
 ### Topic 6
+6004\. [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844) [[more](#6004-cosplat-complementary-surface-geometry-learning-for-generalizable-surface-reconstruction)]  
+**Authors:** Fance Wei, Yanan He, Zhetong Yan, ..., Pei An, Jiaqi Yang
+
+6009\. [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) [[more](#6009-city-mesh3r-v2-efficient-and-high-quality-city-scale-3d-mesh-reconstruction)]  
+**Authors:** Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha
+
+6010\. [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) [[more](#6010-lightning-gs-geometry-guided-lidar-camera-3d-gaussian-splatting-for-novel-view-synthesis)]  
+**Authors:** Yang Liu, Ran Yang, Liuzhao Li, Xiang Gao
 
 
 Back to [[top](#topics)]
@@ -124,6 +121,8 @@ Back to [[top](#topics)]
 <a id="topic-7"></a>
 
 ### Topic 7
+7002\. [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606) [[more](#7002-memi-reverse-engineering-what-robots-should-remember)]  
+**Authors:** Sooyoung Ryu, Yinpei Dai, Yilun Du, Chelsea Finn, Yuejiang Liu
 
 
 Back to [[top](#topics)]
@@ -138,159 +137,160 @@ Back to [[top](#topics)]
 
 ---
 ## Full paper list
- <a id="1000-keep-what-you-know-fix-as-you-go-evolving-vision-language-action-models-beyond-demonstrations"></a>
+ <a id="1000-who-decides-the-next-move-phase-aware-decision-allocation-for-efficient-robot-use-agents"></a>
 
-### 1000\. [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774)
-**ArXiv:** 2612.46774 [[page](https://arxiv.org/abs/2612.46774)] [[pdf](https://arxiv.org/pdf/2612.46774.pdf)]
+### 1000\. [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877)
+**ArXiv:** 2612.48877 [[page](https://arxiv.org/abs/2612.48877)] [[pdf](https://arxiv.org/pdf/2612.48877.pdf)]
 
-**Authors:** Mingxi Jiang, Zikang Chen, Xinran Yu, Yasutaka Narazaki, Ziying Song
+**Authors:** Jinghong Xu, Shengdong Du, Xiuwen Yi, ..., Yan Yang, Tianrui Li
 
-**Abstract:** Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins skew toward easy tasks and bend shared velocity fields inside a single Action Expert. We propose SOLVER, a scale-free framework updating a single Action-Expert LoRA from binary outcomes without test-time overhead by uniting divergence splitting with a proprioceptive gripper guard, competence-gated velocity anchoring under a Flow-ODE Grönwall bound, and multi-anchor polar-cone dual-QP consolidation. Across diverse VLA scales, manipulation suites, and zero-shot counterfactual transfer, SOLVER sustains monotonic recursive gains while curbing forgetting and compact-model collapse.
+**Abstract:** Robot-use agents often consult a vision-language model (VLM) for successive motion adjustments even when local feedback suffices. We observe that the need for semantic reasoning varies across action phases, while similar geometric decisions recur across tasks. We introduce PhaseRUA, a phase-aware decision allocation framework that determines when the VLM should intervene and what it needs to decide. The VLM generates an action phase plan online from the instruction and scene observations. Phase objectives and tool constraints focus its reasoning on the current operation. PhaseRUA delegates motion corrections to local controllers and returns control to the VLM at critical decisions, such as whether to release an object. We further decouple task interpretation from local manipulation by learning reusable language-free manipulation skills. Once the VLM selects a target region, each skill can make successive geometric decisions in a single invocation using visual and proprioceptive feedback. We train both skills exclusively on randomized synthetic scenes generated independently of the evaluation tasks. No component of PhaseRUA requires downstream training or fine-tuning. Experimental results demonstrate that PhaseRUA reduces both the frequency of VLM invocations and the reasoning overhead per invocation, substantially improving execution efficiency while maintaining a high task success rate.
 
-**Comment:** Criteria 1 and 7: SOLVER enables recursive self-improvement of Vision-Language-Action policies using binary outcome rewards, divergence splitting, and velocity anchoring, demonstrating sustained manipulation performance gains while mitigating catastrophic forgetting.
-
-**Relevance:** 10
-Back to [[topic](#topic-1)] [[top](#topics)]
-
-<a id="1001-instantwam-instant-world-action-model-via-asymmetric-one-step-decoding"></a>
-
-### 1001\. [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](https://arxiv.org/abs/2612.46840)
-**ArXiv:** 2612.46840 [[page](https://arxiv.org/abs/2612.46840)] [[pdf](https://arxiv.org/pdf/2612.46840.pdf)]
-
-**Authors:** Guiyi Wu, Siyuan Xu
-
-**Abstract:** World Action Models (WAMs) regenerate every action plan from noise, even though much of the next plan was already predicted at the previous replan. This redundancy wastes computation and ignores the temporal structure of closed-loop control. We introduce InstantWAM, built on a simple asymmetric principle: generate the first plan from scratch, then iteratively update the already-in-motion future. InstantWAM carries the unexecuted suffix into the next planning window as a persistent generative state, perturbs it back onto the pretrained flow, and corrects it with a single observation-conditioned evaluation. The WAM's own action attention determines how long the inherited future remains useful. Repeated multi-step generation thereby reduces to single-step decoding without any training or modification to the frozen model. InstantWAM reduces average network function evaluations from 10 to 1.62, delivering $3.19\times$ faster planner calls and $2.47\times$ faster episode-level planning. On RoboTwin, it achieves 91.27% success versus 91.83% for 10-step FastWAM; on LIBERO, it reaches 95.75%. The future should not be discarded at every replan, but carried forward and incrementally updated.
-
-**Comment:** Criterion 1: InstantWAM introduces training-free, observation-conditioned one-step decoding for World Action Models, achieving 2.47× faster episode-level planning while maintaining 91.27% success on RoboTwin and 95.75% on LIBERO.
+**Comment:** Criteria 1 and 7: PhaseRUA combines online VLM-based task planning with reusable manipulation skills and feedback-driven local controllers, reducing VLM invocations and reasoning overhead while maintaining high task success rates.
 
 **Relevance:** 10
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1002-recast-wam-rethinking-conditioning-and-supervision-targets-for-robust-world-action-modeling"></a>
+<a id="1001-iclduo-dual-system-robotic-in-context-learning-via-human-to-robot-video-translation"></a>
 
-### 1002\. [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953)
-**ArXiv:** 2612.46953 [[page](https://arxiv.org/abs/2612.46953)] [[pdf](https://arxiv.org/pdf/2612.46953.pdf)]
+### 1001\. [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670)
+**ArXiv:** 2612.48670 [[page](https://arxiv.org/abs/2612.48670)] [[pdf](https://arxiv.org/pdf/2612.48670.pdf)]
 
-**Authors:** Shubin Chen, Zhiyuan Liu, Zhihao Zhan, Jianhao Lai, Guangrun Wang
+**Authors:** Ziyu Wei, Ziqin Wang, Liyao Wang, ..., Zhigang Li, Si Liu
 
-**Abstract:** World-action models (WAMs) couple future world prediction with action generation to ground physical control, yet policies fine-tuned on clean demonstrations degrade sharply under visual scene shifts. Clean demonstrations lack distractors, while uniform video losses reconstruct static backgrounds alongside task motion. Online augmentation adds visual diversity without extra sensors or generative editors, but shared causal video tokenization entangles current conditioning with future supervision targets: full-clip donor mixing injects clutter into future targets, while single-pass initial-frame edits leak donor features into future latents via causal temporal convolutions. We introduce ReCAST-WAM, which applies clip-coherent appearance transforms to the anchor clip and mixes an in-batch cross-scene donor frame only into the current observation. Separately encoding the mixed observation with the frozen video tokenizer eliminates temporal leakage (0.00% vs. up to 20.99% shift under single-pass encoding) and keeps future video latents donor-free. Theoretically, expected flow-matching loss over donor and weight draws fits clean anchor velocities while penalizing donor-induced variance. Across all 50 RoboTwin 2.0 tasks, ReCAST-WAM transfers across three WAM backbones without architectural or inference changes, raising Random-scene success from 48.78% to 71.90% on OpenWAM-$α$, 4.20% to 55.28% on Fast-WAM, and 72.50% to 80.88% on InternW0-$Δ$ (reaching 92.14% Clean and 86.51% Average, surpassing comparably sized 4D, RGB-D, and teacher-aligned WAMs). Rollout audits confirm sharper object-centric attention, clutter filtering, and +4.75 dB PSNR on moving robot arms. On physical Dual-Piper and Franka robots, ReCAST-WAM outperforms OpenWAM and matches or exceeds $π_{0.5}$ under severe clutter, with negligible training overhead and zero test-time cost.
+**Abstract:** Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial observation, ICLDuo-Brain translates a human demonstration into a scene-aligned robot reference video, while ICLDuo-Act uses this reference and live observations to jointly predict future frames and action chunks. Separating video translation from action prediction allows Brain to learn from human-robot video pairs and Act from robot video-action trajectories. We also introduce SceneDuo, a dataset with multiple tasks sharing the same initial scene, to encourage demonstration following. On seven unseen RoboTwin tasks, ICLDuo achieves $60.05\%$ mean success, exceeding the strongest baseline by $13.10$ percentage points. On three real-world tasks evaluating grounding, trajectory understanding, and instruction following, it improves success over the strongest baseline by $40.0$, $10.0$, and $33.3$ percentage points, respectively. Ablations show complementary pretraining gains and benefits of robot-video conditioning over text and direct human-video inputs.
 
-**Comment:** Criterion 1: ReCAST-WAM improves world-action model robustness through observation-only augmentation and separate video tokenization, raising OpenWAM-α success from 48.78% to 71.90% across 50 RoboTwin 2.0 tasks and demonstrating improvements on physical robots.
-
-**Relevance:** 10
-Back to [[topic](#topic-1)] [[top](#topics)]
-
-<a id="1003-mixworld-sim-and-real-co-training-for-robotic-world-models"></a>
-
-### 1003\. [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093)
-**ArXiv:** 2612.47093 [[page](https://arxiv.org/abs/2612.47093)] [[pdf](https://arxiv.org/pdf/2612.47093.pdf)]
-
-**Authors:** Lei Huang, Abhay Deshpande, Samuel M. Batema, ..., Zhengbo Zou, Dhruv Shah
-
-**Abstract:** Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.
-
-**Comment:** Criterion 1: MixWorld jointly trains action-conditioned robotic world models on simulated and real-world trajectories, improving policy evaluation correlation from 0.196 to 0.475 and Best-of-N manipulation success rates by 16.7 percentage points across four tasks.
+**Comment:** Criterion 1: ICLDuo translates human demonstrations into scene-aligned robot reference videos and jointly predicts future frames and action chunks, outperforming the strongest baseline by 13.10 percentage points on seven unseen RoboTwin tasks.
 
 **Relevance:** 10
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1005-worv-0-native-robot-control-with-memory-and-reasoning-from-simulated-demonstrations"></a>
+<a id="1003-dual-sim-interlocked-physical-generative-world-simulator-for-robotic-manipulation"></a>
 
-### 1005\. [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164)
-**ArXiv:** 2612.47164 [[page](https://arxiv.org/abs/2612.47164)] [[pdf](https://arxiv.org/pdf/2612.47164.pdf)]
+### 1003\. [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815)
+**ArXiv:** 2612.48815 [[page](https://arxiv.org/abs/2612.48815)] [[pdf](https://arxiv.org/pdf/2612.48815.pdf)]
 
-**Authors:** Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, ..., Sunghwan Hong, Yunsung Lee
+**Authors:** Chen Gao, Ke Jin, Yuhang Zheng, ..., Yue Liao, Shuicheng Yan
 
-**Abstract:** Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0
+**Abstract:** Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former's kinematic fidelity with the latter's visual realism. Specifically, Dual-Sim casts world prediction as a conditional transport from simulated kinematics to the target video and proprioceptive state. This transport is learned by a video-state Mixture-of-Transformers, whose video and state experts exchange features along a shared flow to predict both modalities jointly. We further propose kinematic seeding, which replaces the Gaussian flow source with a noisy inversion of the simulated kinematics, so that the generative simulator refines the robot and completes the scene rather than imagining the future from scratch. Dual-Sim surpasses existing methods in long-horizon action following, zero-shot cross-embodiment generalization, and proprioceptive state accuracy. Closed-loop experiments further demonstrate its utility for real-world policy evaluation and training data generation.
 
-**Comment:** Criteria 1 and 7: Introduces a 9B VLM trained on simulated robot demonstrations that integrates memory, reasoning, and feedback-driven control through Adaptive Keypose, achieving 93.1% success on RoboMME and 71.5% on LIBERO-PRO.
+**Comment:** Criteria 1 and 7: Dual-Sim interlocks physics-based and generative world simulators for robotic manipulation, demonstrating improved long-horizon action following, zero-shot cross-embodiment generalization, and closed-loop policy evaluation and training data generation.
 
 **Relevance:** 10
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1007-duorua-full-duplex-human-robot-interaction-while-acting"></a>
+<a id="1006-visioncoder-reinforcing-physical-understanding-by-reconstructing-the-world-as-executable-code"></a>
 
-### 1007\. [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)
-**ArXiv:** 2612.46803 [[page](https://arxiv.org/abs/2612.46803)] [[pdf](https://arxiv.org/pdf/2612.46803.pdf)]
+### 1006\. [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731)
+**ArXiv:** 2612.48731 [[page](https://arxiv.org/abs/2612.48731)] [[pdf](https://arxiv.org/pdf/2612.48731.pdf)]
 
-**Authors:** Yicheng Shi, Zhe Wu, Shiyuan Dong, ..., Fang Chen, Yan Wang
+**Authors:** Hongcheng Gao, Zelin Zheng, Alex Zhou, ..., Sihang Wu, Xiao He
 
-**Abstract:** Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.
+**Abstract:** Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.
 
-**Comment:** Criteria 1 and 7: DuoRUA integrates VLM-generated task plans with real-time human feedback and interruptible robotic manipulation, improving on-time success after incorrect initial decisions from 44.0% to 67.8% in simulation.
+**Comment:** Criteria 1 and 5: VisionCoder reconstructs interactive 3D objects from video as executable simulation programs using physics-grounded reinforcement learning, reducing 3DHarnessBench Chamfer distance by 37% and improving zero-shot robotic manipulation by up to 5.2 percentage points.
 
 **Relevance:** 9
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1008-when-and-how-to-apply-visual-instructions-for-vision-language-action-models"></a>
+<a id="1008-anthrovla-towards-human-like-whole-body-intelligence"></a>
 
-### 1008\. [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896)
-**ArXiv:** 2612.46896 [[page](https://arxiv.org/abs/2612.46896)] [[pdf](https://arxiv.org/pdf/2612.46896.pdf)]
+### 1008\. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
+**ArXiv:** 2612.49157 [[page](https://arxiv.org/abs/2612.49157)] [[pdf](https://arxiv.org/pdf/2612.49157.pdf)]
 
-**Authors:** Aleksander Wojsz, Franciszek Sobota, Marek Cygan, Markus Wulfmeier, Mateusz Wyszyński
+**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, ..., He Wang, Li Yi
 
-**Abstract:** Vision-Language-Action (VLA) models require precise task instructions to reliably control robots. Visual instructions can reduce the ambiguity of language inputs and improve steerability by marking targets directly in camera images, but their effectiveness depends on when and how targets are marked. We systematically ablate instruction timing, shape, delivery format, and view coverage in simulation, using existing policy image inputs without architectural changes. Live markers updated at every observation substantially outperform static, first-frame markers. Short delays have little effect, enabling computationally complex live annotations, whereas delays of several seconds make policies trained with live markers perform worse than policies trained and evaluated with static markers. Across policy backbones and tasks, marker shape interacts with policy and task characteristics, with masks and bounding boxes providing reliable overlay choices. We further compare overlays, blur, blackout, and separate-image instructions, as well as which camera views carry them. On three real-robot tasks, visual instructions consistently improve performance over language alone. These results establish the practical benefits of visual steering and identify temporal alignment and visual design as key factors in reliable robot control.
+**Abstract:** Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.
 
-**Comment:** Criterion 1: This paper systematically investigates visual instruction strategies for Vision-Language-Action policies, demonstrating that dynamically updated visual markers improve robotic control over static markers and that visual instructions consistently outperform language alone on three real-robot tasks.
+**Comment:** Criterion 1: AnthroVLA introduces a humanoid loco-manipulation policy pretrained on 50,000 hours of egocentric human video, achieving 82.5% mean success across four real-world manipulation tasks on a Unitree G1.
 
 **Relevance:** 9
-Back to [[topic](#topic-1)] [[top](#topics)]
-
-<a id="1009-compworld-compositional-action-control-for-video-world-models"></a>
-
-### 1009\. [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951)
-**ArXiv:** 2612.46951 [[page](https://arxiv.org/abs/2612.46951)] [[pdf](https://arxiv.org/pdf/2612.46951.pdf)]
-
-**Authors:** Xuyuan Xiong, Jiwen Yu, Yao Lai, ..., Pengfei Wan, Xihui Liu
-
-**Abstract:** Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard commands, mouse motion, camera poses, and robot-arm trajectories. Yet existing models typically train action-specific modules in isolated representations that are difficult to combine without paired multi-action supervision. We introduce CompWorld, a framework that projects heterogeneous action streams into a text-aligned unified action space using the pretrained text space of a video generator as a shared interface prior, while retaining raw actions as precise inputs. Type-specific encoders map available controls to action tokens, learned "not provided" placeholders fill absent slots, and Action-to-Text Fusion lets text tokens attend to action tokens before conditioning the generator through frozen Fused-Text Cross-Attention. We evaluate CompWorld on separate action-control subsets across an internal 1B model and Wan2.1-1.3B, and on two compositional benchmarks for keyboard plus camera pose and robot-arm plus camera pose, where neither action pair co-occurs in training. Across these settings, CompWorld improves compositional action following and video quality over FrameInject, TokenConcat, and GameFactory, while yielding a more semantically aligned conditioning interface.
-
-**Comment:** Criterion 1: CompWorld introduces a video world model with a text-aligned unified action space that enables compositional control of robot-arm trajectories and camera poses without paired multi-action supervision.
-
-**Relevance:** 8
 Back to [[topic](#topic-1)] [[top](#topics)]
 
 ---
-<a id="2006-on-jepa-isotropy"></a>
+<a id="2007-prediction-error-is-not-change-what-teaches-a-world-model-to-notice-that-the-world-changed"></a>
 
-### 2006\. [On JEPA Isotropy](https://arxiv.org/abs/2612.47036)
-**ArXiv:** 2612.47036 [[page](https://arxiv.org/abs/2612.47036)] [[pdf](https://arxiv.org/pdf/2612.47036.pdf)]
+### 2007\. [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619)
+**ArXiv:** 2612.48619 [[page](https://arxiv.org/abs/2612.48619)] [[pdf](https://arxiv.org/pdf/2612.48619.pdf)]
 
-**Authors:** Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu
+**Authors:** Shubh Garg, Divyansh Pandey, Kapil Wanaskar, ..., Gaytri Jena, Amit Sheth
 
-**Abstract:** We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show that JEPA's oracle risk decreases as its encoder retains more features until it saturates at the bottleneck. Complementarily, JEPA's excess risk is governed by the spectrum of its predictions. JEPA thus reaches optimality at a flat prediction spectrum without requiring an isotropic embedding. We term these conditions predictive isotropy and encoder isotropy, respectively. We establish that the former, enforced by a regularizer, subsumes canonical JEPA designs based on the latter. Experiments corroborate our theory, and our regularizer lowers the test risk and generalization gap of the existing paradigm.
+**Abstract:** World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed. We show that, even in a linear-Gaussian model, training to predict cannot guarantee telling the two apart. In our tests, a large video world model (V-JEPA 2) finds a lighting change more surprising than a moved object once the camera has turned. What separates them is paired supervision, and a robot collects it for free. Each time it opens a drawer or moves an object, its own before/after views show what changed and where. Interaction contrast (IC) adds one term to an action-conditioned patch JEPA. It pushes apart the patches the robot changed and pulls together those it did not, without manual annotations. In held-out simulated houses, IC raises the AUC for "did anything change while I was away?" from 0.54 to 0.77 and beats all seven world-model baselines. On a balanced test where the new view alone carries no answer, only models that combine these pairs with an action-conditioned world model rise above chance (IC 0.64, a supervised loss on the same pairs 0.64). Choosing where to look again by IC's residual makes a robot's memory more accurate, closing 40% of the gap between random choice and an oracle. The gain carries over to an unseen simulator under darkness and dust (+0.28 AUC over DINOv3), to real kitchen videos (+0.17) and to training on 3,753 real robot episodes (+0.09). A world model's surprise is only as meaningful as the pairs it was trained to separate.
 
-**Comment:** Criterion 2: Provides a rigorous theoretical analysis of JEPA self-supervised representation learning, identifying predictive isotropy as the key optimality condition and introducing a regularizer that empirically reduces test risk and the generalization gap.
+**Comment:** Criterion 2: Interaction Contrast introduces a self-supervised contrastive objective for action-conditioned patch JEPA that uses robot interactions to distinguish meaningful scene changes from visual disturbances, improving change-detection AUC from 0.54 to 0.77.
 
 **Relevance:** 9
 Back to [[topic](#topic-2)] [[top](#topics)]
 
 ---
-<a id="4010-grounding-video-understanding-in-4d-motion-evidence"></a>
+<a id="5005-a-unified-3d-generation-model-for-the-agent-era"></a>
 
-### 4010\. [Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/abs/2612.47136)
-**ArXiv:** 2612.47136 [[page](https://arxiv.org/abs/2612.47136)] [[pdf](https://arxiv.org/pdf/2612.47136.pdf)]
+### 5005\. [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085)
+**ArXiv:** 2612.49085 [[page](https://arxiv.org/abs/2612.49085)] [[pdf](https://arxiv.org/pdf/2612.49085.pdf)]
 
-**Authors:** Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, ..., Hui Ren, Heng Ji
+**Authors:** Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, ..., Yue Dong, Jiaolong Yang
 
-**Abstract:** Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/
+**Abstract:** In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context. By varying the domain, resolution, and conditions, an agent can use the same model to generate coarse shapes, refine surface details, complete missing regions, edit local geometry, extend scenes, or synthesize individual parts from references. To realize this formulation, we develop a VAE-free, local-global 3D Diffusion Transformer that performs flow matching directly on an explicit surface-displacement field, supporting open and non-manifold topologies while preserving untouched regions without re-encoding drift. Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality. Beyond standalone generation, agents can compose its capabilities at inference time, independently or in collaboration with human creators, to enable diverse workflows, including ultra-high-resolution asset generation, large-scale scene generation, reference-guided part decomposition, multi-turn editing, and generative 3D reconstruction. By unifying diverse geometric operations within a single model, TRELLIS.3 opens new possibilities for flexible, agent-driven 3D content creation.
 
-**Comment:** Criterion 4: Transfers geometric motion evidence from a frozen 4D perception model into VLM-based video reasoning through query-grounded point tracking and camera motion analysis, improving CameraBench macro AP from 33.70% to 60.21%.
-
-**Relevance:** 8
-Back to [[topic](#topic-4)] [[top](#topics)]
-
----
-<a id="5004-imagine-a-world-with-an-evolving-panoramic-memory"></a>
-
-### 5004\. [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188)
-**ArXiv:** 2612.47188 [[page](https://arxiv.org/abs/2612.47188)] [[pdf](https://arxiv.org/pdf/2612.47188.pdf)]
-
-**Authors:** Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen
-
-**Abstract:** We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene coverage, and correction of generated content when new observations arrive.
-
-**Comment:** Directly matches criteria 5 and 6: GenFusion360 combines diffusion-based panoramic generation with feed-forward 3D Gaussian reconstruction from unposed photographs, improving novel-view quality and scene coverage while enabling progressive scene revision.
+**Comment:** Criterion 5: TRELLIS.3 introduces a VAE-free local-global 3D Diffusion Transformer that performs flow matching directly on explicit surface-displacement fields, achieving state-of-the-art image-to-3D generation quality while supporting geometric refinement, completion, editing, and generative reconstruction.
 
 **Relevance:** 10
 Back to [[topic](#topic-5)] [[top](#topics)]
+
+---
+<a id="6004-cosplat-complementary-surface-geometry-learning-for-generalizable-surface-reconstruction"></a>
+
+### 6004\. [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844)
+**ArXiv:** 2612.48844 [[page](https://arxiv.org/abs/2612.48844)] [[pdf](https://arxiv.org/pdf/2612.48844.pdf)]
+
+**Authors:** Fance Wei, Yanan He, Zhetong Yan, ..., Pei An, Jiaqi Yang
+
+**Abstract:** Feed-forward Gaussian Splatting enables efficient surface reconstruction from sparse views, yet the geometry of its predicted primitives remains ambiguous under rendering-driven supervision. Specifically, distinct primitive configurations can produce similar renderings, as geometric errors can be compensated for by adjustments to appearance parameters. To resolve this ambiguity, we propose CoSplat, a feed-forward 2DGS framework that explicitly constrains surfel geometry. We first introduce Geometry-Calibrated Normal Supervision to directly regularize primitive orientations and mitigate geometric drift caused by geometry-appearance compensation. Since local normal constraints are insufficient to recover globally coherent geometry from sparse views, we further propose Confidence-Guided Tangent-Plane Depth Propagation, which translates reliable local orientations into surface-aligned depth hypotheses and validates them using multi-view geometric evidence, thereby promoting globally coherent surface reconstruction. Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference. Zero-shot evaluations on DTU, BlendedMVS, and ETH3D further demonstrate strong cross-dataset generalization.
+
+**Comment:** Criterion 6: CoSplat introduces geometry-calibrated normal supervision and confidence-guided tangent-plane depth propagation for sparse-view Gaussian surface reconstruction, achieving state-of-the-art accuracy among feed-forward Gaussian methods on DTU.
+
+**Relevance:** 10
+Back to [[topic](#topic-6)] [[top](#topics)]
+
+<a id="6009-city-mesh3r-v2-efficient-and-high-quality-city-scale-3d-mesh-reconstruction"></a>
+
+### 6009\. [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892)
+**ArXiv:** 2612.48892 [[page](https://arxiv.org/abs/2612.48892)] [[pdf](https://arxiv.org/pdf/2612.48892.pdf)]
+
+**Authors:** Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha
+
+**Abstract:** High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geometry merging. However, these methods often produce irregular mesh surfaces and structural distortions that limit their suitability for downstream simulation applications. In this paper, we propose a novel mesh optimization framework based on a three-stage hybrid optimization strategy that jointly improves convergence, geometric fidelity, and surface regularity while preserving fine-grained urban details. We further introduce a detail-aware surface regularization loss that suppresses local mesh artifacts, including noise and geometric distortions. City-Mesh3R-v2 also enhances the scalability of city-scale reconstruction through boundary-aware partition optimization, which stabilizes mesh refinement. Experiments on large-scale urban reconstruction benchmarks demonstrate that City-Mesh3R-v2 achieves higher geometric accuracy and superior mesh quality than the compared state-of-the-art city-scale reconstruction methods. The proposed frozen boundary support band enables up to a 3$\times$ speedup in mesh refinement relative to City-Mesh3R, while the complete pipeline achieves the lowest average end-to-end runtime to reconstruct the mesh surface from the sparse SFM, among the evaluated methods. These results highlight the effectiveness of City-Mesh3R-v2 for scalable, efficient, and simulation-ready city-scale 3D mesh reconstruction.
+
+**Comment:** Criterion 6: City-Mesh3R-v2 introduces three-stage hybrid mesh optimization, detail-aware surface regularization, and boundary-aware partition optimization for city-scale multi-view 3D reconstruction, achieving superior geometric accuracy and up to 3× faster mesh refinement.
+
+**Relevance:** 8
+Back to [[topic](#topic-6)] [[top](#topics)]
+
+<a id="6010-lightning-gs-geometry-guided-lidar-camera-3d-gaussian-splatting-for-novel-view-synthesis"></a>
+
+### 6010\. [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734)
+**ArXiv:** 2612.48734 [[page](https://arxiv.org/abs/2612.48734)] [[pdf](https://arxiv.org/pdf/2612.48734.pdf)]
+
+**Authors:** Yang Liu, Ran Yang, Liuzhao Li, Xiang Gao
+
+**Abstract:** 3D Gaussian splatting (3DGS) enables photorealistic scene reconstruction and real-time rendering of novel views. Conventional 3DGS pipelines typically rely on computationally expensive structure from motion to estimate camera poses and initialize scene geometry. LiDAR-camera systems, however, can directly leverage existing trajectories and point clouds for initialization. Even with accurate initialization, photometric optimization can move Gaussians away from measured surfaces to compensate for errors in supervision or sensor alignment. To address this problem, we introduce Lightning-GS, an offline 3DGS framework that uses LiDAR geometry throughout reconstruction. First, we adapt Gaussian sampling to local surface geometry and impose direction-dependent bounds on center displacement. Second, the framework projects the map into training views to correct semantic masks and exclude occluded points from depth supervision. Third, spatiotemporal self-calibration accounts for shared extrinsic and timing errors as well as frame-specific trajectory errors. Extensive experiments on public datasets and real-world data collected across diverse platforms demonstrate that Lightning-GS achieves higher-quality novel-view synthesis with improved surface coverage and geometric consistency.
+
+**Comment:** Criterion 6: Lightning-GS introduces geometry-guided Gaussian Splatting with adaptive Gaussian sampling, constrained center displacement, and spatiotemporal self-calibration to improve reconstruction quality and geometric consistency.
+
+**Relevance:** 8
+Back to [[topic](#topic-6)] [[top](#topics)]
+
+---
+<a id="7002-memi-reverse-engineering-what-robots-should-remember"></a>
+
+### 7002\. [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606)
+**ArXiv:** 2612.48606 [[page](https://arxiv.org/abs/2612.48606)] [[pdf](https://arxiv.org/pdf/2612.48606.pdf)]
+
+**Authors:** Sooyoung Ryu, Yinpei Dai, Yilun Du, Chelsea Finn, Yuejiang Liu
+
+**Abstract:** Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.
+
+**Comment:** Criterion 7: MEMI introduces a self-improving robot memory framework that infers memory targets from demonstrations and iteratively refines reasoning-model prompts through prediction errors, achieving 99.4% success on RoboMME when paired with a low-level controller.
+
+**Relevance:** 10
+Back to [[topic](#topic-7)] [[top](#topics)]
