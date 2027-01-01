@@ -2,15 +2,15 @@
 title: Arxiv Daily
 ---
 
-# Personalized Daily Arxiv Papers 12/31/2026
+# Personalized Daily Arxiv Papers 01/01/2027
 
-<time id="gptpa-last-update" datetime="2026-12-31T15:00:02.971037+00:00">Last update: 2026-12-31T15:00:02.971037+00:00</time>
+<time id="gptpa-last-update" datetime="2027-01-01T15:00:03.550061+00:00">Last update: 2027-01-01T15:00:03.550061+00:00</time>
 
 This project is adapted from [tatsu-lab/gpt_paper_assistant](https://github.com/tatsu-lab/gpt_paper_assistant). The source code of this project is at [Variante/gpt_paper_assistant](https://github.com/Variante/gpt_paper_assistant)
 
 About me on [Bilibili](https://space.bilibili.com/823532). Help keep the website running:
 
-<a href="https://www.buymeacoffee.com/Variante"><img src="https://img.buymeacoffee.com/button-api/?text=Help cover GPT cost&emoji=🥬&slug=Variante&button_colour=76721b&font_colour=ffffff&font_family=Bree&outline_colour=000000&coffee_colour=FFDD00" /></a>
+<a href="https://www.buymeacoffee.com/Variante"><img src="https://img.buymeacoffee.com/button-api/?text=Help cover GPT cost&emoji=🥗&slug=Variante&button_colour=544961&font_colour=ffffff&font_family=Comic&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
 
 <a id="topics"></a>
@@ -47,20 +47,35 @@ Paper selection prompt and criteria (jump to the section by clicking the link):
 <a id="topic-1"></a>
 
 ### Topic 1
-1000\. [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877) [[more](#1000-who-decides-the-next-move-phase-aware-decision-allocation-for-efficient-robot-use-agents)]  
-**Authors:** Jinghong Xu, Shengdong Du, Xiuwen Yi, ..., Yan Yang, Tianrui Li
+1000\. [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728) [[more](#1000-lfo-btg-a-symbolic-connection-approach-for-decoupling-probabilistic-vlm-planning-and-execution-via-first-principles-skills-and-typed-behavior-trees)]  
+**Authors:** Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi
 
-1001\. [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670) [[more](#1001-iclduo-dual-system-robotic-in-context-learning-via-human-to-robot-video-translation)]  
-**Authors:** Ziyu Wei, Ziqin Wang, Liyao Wang, ..., Zhigang Li, Si Liu
+1001\. [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648) [[more](#1001-taskjev-streaming-execution-monitoring-for-hierarchical-robotic-agents)]  
+**Authors:** Jingqiu Wu, Lei Yao, Yirui Zhou, Lap-Pui Chau, Yi Wang
 
-1003\. [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) [[more](#1003-dual-sim-interlocked-physical-generative-world-simulator-for-robotic-manipulation)]  
-**Authors:** Chen Gao, Ke Jin, Yuhang Zheng, ..., Yue Liao, Shuicheng Yan
+1003\. [TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations](https://arxiv.org/abs/2612.51071) [[more](#1003-tandem-an-mllm-guided-policy-for-tactile-informed-manipulation-beyond-demonstrations)]  
+**Authors:** Chang Su, Shuhe Huang, Zeyu Xia, ..., Daolin Ma, Jun Zhu
 
-1006\. [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) [[more](#1006-visioncoder-reinforcing-physical-understanding-by-reconstructing-the-world-as-executable-code)]  
-**Authors:** Hongcheng Gao, Zelin Zheng, Alex Zhou, ..., Sihang Wu, Xiao He
+1005\. [CFG-DAgger: Learning from Corrections, Steering Away from Mistakes](https://arxiv.org/abs/2612.51021) [[more](#1005-cfg-dagger-learning-from-corrections-steering-away-from-mistakes)]  
+**Authors:** Xi Zhang, Caicheng Wang, Ziyuan Qin, ..., Zipeng Ye, Jie Hu
 
-1008\. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) [[more](#1008-anthrovla-towards-human-like-whole-body-intelligence)]  
-**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, ..., He Wang, Li Yi
+1006\. [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](https://arxiv.org/abs/2612.51037) [[more](#1006-where-do-world-action-models-read-language-instructions-reach-the-action-through-video-tokens)]  
+**Authors:** Jun Liu, Yixun Hu, Weihao Zeng, ..., Yanzhi Wang, Dong Huang
+
+1007\. [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122) [[more](#1007-lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-models)]  
+**Authors:** Ciem Cornelissen, Sam Leroux, Pieter Simoens
+
+1008\. [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) [[more](#1008-dreamone-video-only-dreaming-enables-self-improving-unified-world-action-models)]  
+**Authors:** Junyu Zhang, Mingtong Zhang, Runpei Dong, ..., Huan Zhang, Jiayuan Mao
+
+1011\. [StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies](https://arxiv.org/abs/2612.50662) [[more](#1011-statekv-visibility-aware-kv-cache-management-for-vision-language-action-policies)]  
+**Authors:** Xuji Zhang
+
+1012\. [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119) [[more](#1012-it-takes-two-learning-from-replayed-robot-failures-via-proactive-and-reactive-takeovers)]  
+**Authors:** Zengyi Wo, Yukang Cao, Shiyu Zhang, ..., Liang Wang, Chenyang Si
+
+1013\. [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095) [[more](#1013-generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents)]  
+**Authors:** Qingxiang Zhu, Junjie Lu, Chuheng Zhang, ..., Chonghan Liu, Ge Zhang
 
 
 Back to [[top](#topics)]
@@ -69,8 +84,6 @@ Back to [[top](#topics)]
 <a id="topic-2"></a>
 
 ### Topic 2
-2007\. [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) [[more](#2007-prediction-error-is-not-change-what-teaches-a-world-model-to-notice-that-the-world-changed)]  
-**Authors:** Shubh Garg, Divyansh Pandey, Kapil Wanaskar, ..., Gaytri Jena, Amit Sheth
 
 
 Back to [[top](#topics)]
@@ -95,8 +108,11 @@ Back to [[top](#topics)]
 <a id="topic-5"></a>
 
 ### Topic 5
-5005\. [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) [[more](#5005-a-unified-3d-generation-model-for-the-agent-era)]  
-**Authors:** Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, ..., Yue Dong, Jiaolong Yang
+5009\. [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197) [[more](#5009-worldrw-consistent-long-range-world-generation-by-learning-to-read-and-write-an-online-3d-gaussian-scene)]  
+**Authors:** Jiahua Dong, Shuai Tang, Yu-Xiong Wang
+
+5010\. [FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins](https://arxiv.org/abs/2612.51199) [[more](#5010-first-faithful-interactive-realistic-simulation-ready-twins)]  
+**Authors:** Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, ..., H. Jin Kim, Youngseok Jang
 
 
 Back to [[top](#topics)]
@@ -105,14 +121,6 @@ Back to [[top](#topics)]
 <a id="topic-6"></a>
 
 ### Topic 6
-6004\. [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844) [[more](#6004-cosplat-complementary-surface-geometry-learning-for-generalizable-surface-reconstruction)]  
-**Authors:** Fance Wei, Yanan He, Zhetong Yan, ..., Pei An, Jiaqi Yang
-
-6009\. [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) [[more](#6009-city-mesh3r-v2-efficient-and-high-quality-city-scale-3d-mesh-reconstruction)]  
-**Authors:** Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha
-
-6010\. [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) [[more](#6010-lightning-gs-geometry-guided-lidar-camera-3d-gaussian-splatting-for-novel-view-synthesis)]  
-**Authors:** Yang Liu, Ran Yang, Liuzhao Li, Xiang Gao
 
 
 Back to [[top](#topics)]
@@ -121,8 +129,11 @@ Back to [[top](#topics)]
 <a id="topic-7"></a>
 
 ### Topic 7
-7002\. [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606) [[more](#7002-memi-reverse-engineering-what-robots-should-remember)]  
-**Authors:** Sooyoung Ryu, Yinpei Dai, Yilun Du, Chelsea Finn, Yuejiang Liu
+7002\. [RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory](https://arxiv.org/abs/2612.50651) [[more](#7002-robomme-tempo-benchmarking-and-mitigating-temporal-shortcuts-in-robotic-memory)]  
+**Authors:** Xuji Zhang
+
+7004\. [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975) [[more](#7004-physical-rsi-gym-an-evaluation-framework-for-physical-recursive-self-improvement)]  
+**Authors:** Fan Yang, Junsong Wu, Yihui Cai, ..., Jun Wang, Shangding Gu
 
 
 Back to [[top](#topics)]
@@ -137,160 +148,200 @@ Back to [[top](#topics)]
 
 ---
 ## Full paper list
- <a id="1000-who-decides-the-next-move-phase-aware-decision-allocation-for-efficient-robot-use-agents"></a>
+ <a id="1000-lfo-btg-a-symbolic-connection-approach-for-decoupling-probabilistic-vlm-planning-and-execution-via-first-principles-skills-and-typed-behavior-trees"></a>
 
-### 1000\. [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877)
-**ArXiv:** 2612.48877 [[page](https://arxiv.org/abs/2612.48877)] [[pdf](https://arxiv.org/pdf/2612.48877.pdf)]
+### 1000\. [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728)
+**ArXiv:** 2612.50728 [[page](https://arxiv.org/abs/2612.50728)] [[pdf](https://arxiv.org/pdf/2612.50728.pdf)]
 
-**Authors:** Jinghong Xu, Shengdong Du, Xiuwen Yi, ..., Yan Yang, Tianrui Li
+**Authors:** Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi
 
-**Abstract:** Robot-use agents often consult a vision-language model (VLM) for successive motion adjustments even when local feedback suffices. We observe that the need for semantic reasoning varies across action phases, while similar geometric decisions recur across tasks. We introduce PhaseRUA, a phase-aware decision allocation framework that determines when the VLM should intervene and what it needs to decide. The VLM generates an action phase plan online from the instruction and scene observations. Phase objectives and tool constraints focus its reasoning on the current operation. PhaseRUA delegates motion corrections to local controllers and returns control to the VLM at critical decisions, such as whether to release an object. We further decouple task interpretation from local manipulation by learning reusable language-free manipulation skills. Once the VLM selects a target region, each skill can make successive geometric decisions in a single invocation using visual and proprioceptive feedback. We train both skills exclusively on randomized synthetic scenes generated independently of the evaluation tasks. No component of PhaseRUA requires downstream training or fine-tuning. Experimental results demonstrate that PhaseRUA reduces both the frequency of VLM invocations and the reasoning overhead per invocation, substantially improving execution efficiency while maintaining a high task success rate.
+**Abstract:** End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3 categories) and manipulation skills from Kuhn-Tucker contact-state transitions (12 skills). Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations. Through video-based closed-loop self-debugging, a single VLM agent combines skill refinement and graph operand updates, completing a three-subgraph workflow in 2-3 turns (1-2 minutes) versus 27 API calls for GaP's native generator. A T-shirt folding study highlights where human-in-the-loop intervention remains useful for deformable objects. Code and skills: https://github.com/katsushi-ikeuchi/LFO-BTG
 
-**Comment:** Criteria 1 and 7: PhaseRUA combines online VLM-based task planning with reusable manipulation skills and feedback-driven local controllers, reducing VLM invocations and reasoning overhead while maintaining high task success rates.
-
-**Relevance:** 10
-Back to [[topic](#topic-1)] [[top](#topics)]
-
-<a id="1001-iclduo-dual-system-robotic-in-context-learning-via-human-to-robot-video-translation"></a>
-
-### 1001\. [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670)
-**ArXiv:** 2612.48670 [[page](https://arxiv.org/abs/2612.48670)] [[pdf](https://arxiv.org/pdf/2612.48670.pdf)]
-
-**Authors:** Ziyu Wei, Ziqin Wang, Liyao Wang, ..., Zhigang Li, Si Liu
-
-**Abstract:** Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial observation, ICLDuo-Brain translates a human demonstration into a scene-aligned robot reference video, while ICLDuo-Act uses this reference and live observations to jointly predict future frames and action chunks. Separating video translation from action prediction allows Brain to learn from human-robot video pairs and Act from robot video-action trajectories. We also introduce SceneDuo, a dataset with multiple tasks sharing the same initial scene, to encourage demonstration following. On seven unseen RoboTwin tasks, ICLDuo achieves $60.05\%$ mean success, exceeding the strongest baseline by $13.10$ percentage points. On three real-world tasks evaluating grounding, trajectory understanding, and instruction following, it improves success over the strongest baseline by $40.0$, $10.0$, and $33.3$ percentage points, respectively. Ablations show complementary pretraining gains and benefits of robot-video conditioning over text and direct human-video inputs.
-
-**Comment:** Criterion 1: ICLDuo translates human demonstrations into scene-aligned robot reference videos and jointly predicts future frames and action chunks, outperforming the strongest baseline by 13.10 percentage points on seven unseen RoboTwin tasks.
+**Comment:** Directly matches criteria 1 and 7 by introducing a VLM-based robotic manipulation framework that composes first-principles skills into typed behavior trees and uses video-based closed-loop self-debugging to complete manipulation workflows in 2–3 turns without human demonstrations.
 
 **Relevance:** 10
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1003-dual-sim-interlocked-physical-generative-world-simulator-for-robotic-manipulation"></a>
+<a id="1001-taskjev-streaming-execution-monitoring-for-hierarchical-robotic-agents"></a>
 
-### 1003\. [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815)
-**ArXiv:** 2612.48815 [[page](https://arxiv.org/abs/2612.48815)] [[pdf](https://arxiv.org/pdf/2612.48815.pdf)]
+### 1001\. [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648)
+**ArXiv:** 2612.50648 [[page](https://arxiv.org/abs/2612.50648)] [[pdf](https://arxiv.org/pdf/2612.50648.pdf)]
 
-**Authors:** Chen Gao, Ke Jin, Yuhang Zheng, ..., Yue Liao, Shuicheng Yan
+**Authors:** Jingqiu Wu, Lei Yao, Yirui Zhou, Lap-Pui Chau, Yi Wang
 
-**Abstract:** Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former's kinematic fidelity with the latter's visual realism. Specifically, Dual-Sim casts world prediction as a conditional transport from simulated kinematics to the target video and proprioceptive state. This transport is learned by a video-state Mixture-of-Transformers, whose video and state experts exchange features along a shared flow to predict both modalities jointly. We further propose kinematic seeding, which replaces the Gaussian flow source with a noisy inversion of the simulated kinematics, so that the generative simulator refines the robot and completes the scene rather than imagining the future from scratch. Dual-Sim surpasses existing methods in long-horizon action following, zero-shot cross-embodiment generalization, and proprioceptive state accuracy. Closed-loop experiments further demonstrate its utility for real-world policy evaluation and training data generation.
+**Abstract:** Hierarchical robotic agents typically monitor execution progress by periodically querying a vision-language model (VLM). However, this paradigm frequently blocks the agent loop, incurs high API costs, and suffers from limited recognition accuracy. To address this limitation, we present TaskJev, a streaming verifier that scores continued execution, subgoal completion, and failure intervention from visual history. Trained on existing robotic manipulation datasets, TaskJev learns when to intervene and reliably distinguishes among the predefined states (Wait, Success, and Failure). For long-context efficiency, it retains recent details in a bounded attention window while recurrently compressing earlier states. We integrate TaskJev into a robotic agent and validate its reliability in closed-loop execution. Across three simulation benchmarks, TaskJev improves task performance and reduces VLM calls relative to periodic monitoring. As history grows, scoring latency stays nearly constant without notable score degradation. On an AgileX Piper arm, TaskJev achieves a 58.3% relative improvement in success rate over periodic VLM monitoring while reducing completion time and VLM calls.
 
-**Comment:** Criteria 1 and 7: Dual-Sim interlocks physics-based and generative world simulators for robotic manipulation, demonstrating improved long-horizon action following, zero-shot cross-embodiment generalization, and closed-loop policy evaluation and training data generation.
+**Comment:** Criteria 1 and 7: TaskJev introduces a streaming execution verifier for hierarchical robotic manipulation agents that enables closed-loop failure intervention, achieving a 58.3% relative improvement in real-world success rate while reducing VLM calls.
 
 **Relevance:** 10
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1006-visioncoder-reinforcing-physical-understanding-by-reconstructing-the-world-as-executable-code"></a>
+<a id="1003-tandem-an-mllm-guided-policy-for-tactile-informed-manipulation-beyond-demonstrations"></a>
 
-### 1006\. [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731)
-**ArXiv:** 2612.48731 [[page](https://arxiv.org/abs/2612.48731)] [[pdf](https://arxiv.org/pdf/2612.48731.pdf)]
+### 1003\. [TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations](https://arxiv.org/abs/2612.51071)
+**ArXiv:** 2612.51071 [[page](https://arxiv.org/abs/2612.51071)] [[pdf](https://arxiv.org/pdf/2612.51071.pdf)]
 
-**Authors:** Hongcheng Gao, Zelin Zheng, Alex Zhou, ..., Sihang Wu, Xiao He
+**Authors:** Chang Su, Shuhe Huang, Zeyu Xia, ..., Daolin Ma, Jun Zhu
 
-**Abstract:** Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.
+**Abstract:** General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback. Our goal-conditioned coordination mechanism enables the execution model to adapt MLLM-generated end-effector goals according to their confidence and its learned manipulation skills. To ground this guidance in physical contact, we jointly predict actions and future contact changes, using tactile feedback to refine actions as contact evolves. Across five tactile-dependent real-world tasks involving fragile objects, liquids, and tools, TANDEM achieves 58% average success under out-of-distribution conditions, compared with 32% for direct MLLM control and 2% for the strongest non-MLLM baseline. It also achieves the highest average in-distribution success of 80%, ranking first or jointly first on four of five tasks. Ablation studies on fine-grained tool manipulation show that TANDEM achieves 60% task success compared with 30% for a propose-and-select strategy and 20% for either model alone. In fragile-object manipulation, online tactile feedback doubles task success from 40% to 80%.
 
-**Comment:** Criteria 1 and 5: VisionCoder reconstructs interactive 3D objects from video as executable simulation programs using physics-grounded reinforcement learning, reducing 3DHarnessBench Chamfer distance by 37% and improving zero-shot robotic manipulation by up to 5.2 percentage points.
+**Comment:** Criterion 1: TANDEM integrates MLLM-generated end-effector goals with learned manipulation policies and online tactile feedback, achieving 58% out-of-distribution success across five real-world tasks compared with 32% for direct MLLM control.
+
+**Relevance:** 10
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1005-cfg-dagger-learning-from-corrections-steering-away-from-mistakes"></a>
+
+### 1005\. [CFG-DAgger: Learning from Corrections, Steering Away from Mistakes](https://arxiv.org/abs/2612.51021)
+**ArXiv:** 2612.51021 [[page](https://arxiv.org/abs/2612.51021)] [[pdf](https://arxiv.org/pdf/2612.51021.pdf)]
+
+**Authors:** Xi Zhang, Caicheng Wang, Ziyuan Qin, ..., Zipeng Ye, Jie Hu
+
+**Abstract:** Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\% teleoperation) lift \method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\% to 78.14\%, beating HG-DAgger (71.79\%) and RECAP (70.14\%). At the 100\% teleoperation ceiling, this residual failure probability nearly vanishes and \method{} matches HG-DAgger (87.86\% vs.\ 87.29\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\% teleoperation), \method{} mirrors this trend, reaching 66.7\% mean success vs.\ 53.3\% for HG-DAgger and 46.7\% for RECAP.
+
+**Comment:** Criterion 1: CFG-DAgger applies classifier-free guidance to vision-language-action flow policies to learn from failed rollouts, improving manipulation success from 53.3% to 66.7% over HG-DAgger on three physical dual-arm tasks.
+
+**Relevance:** 10
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1006-where-do-world-action-models-read-language-instructions-reach-the-action-through-video-tokens"></a>
+
+### 1006\. [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](https://arxiv.org/abs/2612.51037)
+**ArXiv:** 2612.51037 [[page](https://arxiv.org/abs/2612.51037)] [[pdf](https://arxiv.org/pdf/2612.51037.pdf)]
+
+**Authors:** Jun Liu, Yixun Hu, Weihao Zeng, ..., Yanzhi Wang, Dong Huang
+
+**Abstract:** World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction. For the Cosmos 3 policy post-trained on DROID (Nano), we combine attention measurements on 26,747 inference calls with controlled interventions on the 120 tasks of RoboLab. Removing the instruction, or replacing it with a task-neutral sentence, drops success below 2%. Padding the default instruction to the length of a more specific one leaves success unchanged while the specific instruction raises it. In Nano, attention mass averaged over heads is a poor guide to where the instruction is used. Action and video queries attend to the instruction mostly in layers 0 to 6, yet hiding the instruction tokens there leaves success unchanged, whereas hiding the template that follows them drops it from 35% to 6%. Hiding the instruction tokens in layers 7 to 13 cuts success to 13%, and masking all text after layer 13 has no detectable effect. In layers 7 to 13, hiding it from the video queries alone cuts success to 11%, while hiding it from the action queries alone leaves it at 40%. FLUX 3 Action and Praxis-1 show the same split in their second window of depth. An instruction switched to another task mid-episode is followed, and hiding it in layers 7 to 13 lowers success on the new task from 57% to 11%. Replacing the video states after layer 13 with those computed under another instruction makes the policy perform the other task, and the same interchange gives Praxis-1 the success of the other instruction and FLUX 3 most of it. The instruction thus reaches the action through the video representations. Raising Nano's attention on the instruction in layers 7 to 13 does not raise success. Interventions on what each layer can read, not head-averaged attention maps, locate where a world action model uses its instruction.
+
+**Comment:** Criterion 1: Controlled interventions across 120 RoboLab tasks demonstrate that world action models convey language instructions to robotic actions through video representations, with consistent findings across Cosmos 3 Nano, FLUX 3 Action, and Praxis-1.
+
+**Relevance:** 10
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1007-lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-models"></a>
+
+### 1007\. [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122)
+**ArXiv:** 2612.51122 [[page](https://arxiv.org/abs/2612.51122)] [[pdf](https://arxiv.org/pdf/2612.51122.pdf)]
+
+**Authors:** Ciem Cornelissen, Sam Leroux, Pieter Simoens
+
+**Abstract:** World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.
+
+**Comment:** Matches criteria 1 and 2 by introducing label-free JEPA world-model pretraining using discrete latent actions and frame-change prediction, achieving 75% planning success across four benchmarks with only 1% of episodes labeled.
+
+**Relevance:** 10
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1008-dreamone-video-only-dreaming-enables-self-improving-unified-world-action-models"></a>
+
+### 1008\. [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192)
+**ArXiv:** 2612.51192 [[page](https://arxiv.org/abs/2612.51192)] [[pdf](https://arxiv.org/pdf/2612.51192.pdf)]
+
+**Authors:** Junyu Zhang, Mingtong Zhang, Runpei Dong, ..., Huan Zhang, Jiayuan Mao
+
+**Abstract:** We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.
+
+**Comment:** Matches criteria 1 and 7 by introducing a self-improving world-action model framework that generates and evaluates imagined video trajectories for test-time adaptation, improving unseen-task generalization in simulated and real-world Franka manipulation without additional action demonstrations.
+
+**Relevance:** 10
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1011-statekv-visibility-aware-kv-cache-management-for-vision-language-action-policies"></a>
+
+### 1011\. [StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies](https://arxiv.org/abs/2612.50662)
+**ArXiv:** 2612.50662 [[page](https://arxiv.org/abs/2612.50662)] [[pdf](https://arxiv.org/pdf/2612.50662.pdf)]
+
+**Authors:** Xuji Zhang
+
+**Abstract:** We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusion visual keys and values by image grid cell in a spatial state table, updates entries online under occlusion, cover motion, and reappearance, and records arm motion in a separate change-triggered event log read through the standard modulator. Base-camera patches attend to their spatially indexed table entries through zero-initialized rank-16 adapters trained end-to-end on action loss alone. At 512 active slots on RoboMME, StateKV solved 455 of 800 test episodes (56.9%) versus 364 (45.5%) for the locally evaluated FrameSamp+Modul checkpoint (+11.4 points, 95% CI [7.9, 14.9]), and reached 55.4% with 128 slots compared with 44.5% published for 512-slot FrameSamp+Modul. Improvements are largest on object permanence (+59.0 points, 83.5% vs. 24.5%) and visual reference (+9.0 points), while across seven test tasks with a 300-step static wait, StateKV maintained 65.7% accuracy versus 22.6% for FrameSamp+Modul.
+
+**Comment:** Criteria 1 and 7: StateKV introduces visibility-aware spatial memory and change-triggered event logging for vision-language-action manipulation policies, improving RoboMME success by 11.4 percentage points and object permanence performance by 59 points.
 
 **Relevance:** 9
 Back to [[topic](#topic-1)] [[top](#topics)]
 
-<a id="1008-anthrovla-towards-human-like-whole-body-intelligence"></a>
+<a id="1012-it-takes-two-learning-from-replayed-robot-failures-via-proactive-and-reactive-takeovers"></a>
 
-### 1008\. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
-**ArXiv:** 2612.49157 [[page](https://arxiv.org/abs/2612.49157)] [[pdf](https://arxiv.org/pdf/2612.49157.pdf)]
+### 1012\. [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119)
+**ArXiv:** 2612.51119 [[page](https://arxiv.org/abs/2612.51119)] [[pdf](https://arxiv.org/pdf/2612.51119.pdf)]
 
-**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, ..., He Wang, Li Yi
+**Authors:** Zengyi Wo, Yukang Cao, Shiyu Zhang, ..., Liang Wang, Chenyang Si
 
-**Abstract:** Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.
+**Abstract:** A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.
 
-**Comment:** Criterion 1: AnthroVLA introduces a humanoid loco-manipulation policy pretrained on 50,000 hours of egocentric human video, achieving 82.5% mean success across four real-world manipulation tasks on a Unitree G1.
+**Comment:** Matches criterion 1 by introducing RoboITT, a VLA policy post-training method that learns prevention and recovery from replayed failures, improving physical manipulation success from 14% to 84% across five tasks.
 
 **Relevance:** 9
+Back to [[topic](#topic-1)] [[top](#topics)]
+
+<a id="1013-generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents"></a>
+
+### 1013\. [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095)
+**ArXiv:** 2612.51095 [[page](https://arxiv.org/abs/2612.51095)] [[pdf](https://arxiv.org/pdf/2612.51095.pdf)]
+
+**Authors:** Qingxiang Zhu, Junjie Lu, Chuheng Zhang, ..., Chonghan Liu, Ge Zhang
+
+**Abstract:** Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Across all four levels of camera translation bias, models with higher clean success rates also achieved higher success rates under bias. Both Astra models outperformed SOL, especially at the largest offset. At reduced image resolutions, GPT 6.2 Astra retains much of its performance. Our analysis suggests that this robustness may stem from a strategy of approaching targets through shorter, incremental movements, allowing the agent to observe the gripper more frequently and correct its trajectory through visual feedback.
+
+**Comment:** Criterion 1: This empirical study evaluates GPT-based robotic manipulation agents under degraded spatial and visual inputs, identifying incremental movements and closed-loop visual feedback as potential mechanisms for robust manipulation.
+
+**Relevance:** 7
 Back to [[topic](#topic-1)] [[top](#topics)]
 
 ---
-<a id="2007-prediction-error-is-not-change-what-teaches-a-world-model-to-notice-that-the-world-changed"></a>
+<a id="5009-worldrw-consistent-long-range-world-generation-by-learning-to-read-and-write-an-online-3d-gaussian-scene"></a>
 
-### 2007\. [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619)
-**ArXiv:** 2612.48619 [[page](https://arxiv.org/abs/2612.48619)] [[pdf](https://arxiv.org/pdf/2612.48619.pdf)]
+### 5009\. [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197)
+**ArXiv:** 2612.51197 [[page](https://arxiv.org/abs/2612.51197)] [[pdf](https://arxiv.org/pdf/2612.51197.pdf)]
 
-**Authors:** Shubh Garg, Divyansh Pandey, Kapil Wanaskar, ..., Gaytri Jena, Amit Sheth
+**Authors:** Jiahua Dong, Shuai Tang, Yu-Xiong Wang
 
-**Abstract:** World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed. We show that, even in a linear-Gaussian model, training to predict cannot guarantee telling the two apart. In our tests, a large video world model (V-JEPA 2) finds a lighting change more surprising than a moved object once the camera has turned. What separates them is paired supervision, and a robot collects it for free. Each time it opens a drawer or moves an object, its own before/after views show what changed and where. Interaction contrast (IC) adds one term to an action-conditioned patch JEPA. It pushes apart the patches the robot changed and pulls together those it did not, without manual annotations. In held-out simulated houses, IC raises the AUC for "did anything change while I was away?" from 0.54 to 0.77 and beats all seven world-model baselines. On a balanced test where the new view alone carries no answer, only models that combine these pairs with an action-conditioned world model rise above chance (IC 0.64, a supervised loss on the same pairs 0.64). Choosing where to look again by IC's residual makes a robot's memory more accurate, closing 40% of the gap between random choice and an oracle. The gain carries over to an unseen simulator under darkness and dust (+0.28 AUC over DINOv3), to real kitchen videos (+0.17) and to training on 3,753 real robot episodes (+0.09). A world model's surprise is only as meaningful as the pairs it was trained to separate.
+**Abstract:** Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.
 
-**Comment:** Criterion 2: Interaction Contrast introduces a self-supervised contrastive objective for action-conditioned patch JEPA that uses robot interactions to distinguish meaningful scene changes from visual disturbances, improving change-detection AUC from 0.54 to 0.77.
+**Comment:** Matches criteria 5 and 6 by introducing a revisable 3D Gaussian scene as explicit memory for long-range world generation, improving consistency and realism on DL3DV and RealEstate10K while outperforming existing online Gaussian reconstruction methods.
 
-**Relevance:** 9
-Back to [[topic](#topic-2)] [[top](#topics)]
+**Relevance:** 10
+Back to [[topic](#topic-5)] [[top](#topics)]
 
----
-<a id="5005-a-unified-3d-generation-model-for-the-agent-era"></a>
+<a id="5010-first-faithful-interactive-realistic-simulation-ready-twins"></a>
 
-### 5005\. [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085)
-**ArXiv:** 2612.49085 [[page](https://arxiv.org/abs/2612.49085)] [[pdf](https://arxiv.org/pdf/2612.49085.pdf)]
+### 5010\. [FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins](https://arxiv.org/abs/2612.51199)
+**ArXiv:** 2612.51199 [[page](https://arxiv.org/abs/2612.51199)] [[pdf](https://arxiv.org/pdf/2612.51199.pdf)]
 
-**Authors:** Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, ..., Yue Dong, Jiaolong Yang
+**Authors:** Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, ..., H. Jin Kim, Youngseok Jang
 
-**Abstract:** In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context. By varying the domain, resolution, and conditions, an agent can use the same model to generate coarse shapes, refine surface details, complete missing regions, edit local geometry, extend scenes, or synthesize individual parts from references. To realize this formulation, we develop a VAE-free, local-global 3D Diffusion Transformer that performs flow matching directly on an explicit surface-displacement field, supporting open and non-manifold topologies while preserving untouched regions without re-encoding drift. Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality. Beyond standalone generation, agents can compose its capabilities at inference time, independently or in collaboration with human creators, to enable diverse workflows, including ultra-high-resolution asset generation, large-scale scene generation, reference-guided part decomposition, multi-turn editing, and generative 3D reconstruction. By unifying diverse geometric operations within a single model, TRELLIS.3 opens new possibilities for flexible, agent-driven 3D content creation.
+**Abstract:** Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.
 
-**Comment:** Criterion 5: TRELLIS.3 introduces a VAE-free local-global 3D Diffusion Transformer that performs flow matching directly on explicit surface-displacement fields, achieving state-of-the-art image-to-3D generation quality while supporting geometric refinement, completion, editing, and generative reconstruction.
+**Comment:** Matches criteria 5 and 6 by combining generative geometry completion, instance-level mesh reconstruction, and mesh-anchored Gaussian splatting to create physically stable digital twins from monocular RGB video, outperforming baselines on ScanNet++ and Seasoned Place.
 
 **Relevance:** 10
 Back to [[topic](#topic-5)] [[top](#topics)]
 
 ---
-<a id="6004-cosplat-complementary-surface-geometry-learning-for-generalizable-surface-reconstruction"></a>
+<a id="7002-robomme-tempo-benchmarking-and-mitigating-temporal-shortcuts-in-robotic-memory"></a>
 
-### 6004\. [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844)
-**ArXiv:** 2612.48844 [[page](https://arxiv.org/abs/2612.48844)] [[pdf](https://arxiv.org/pdf/2612.48844.pdf)]
+### 7002\. [RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory](https://arxiv.org/abs/2612.50651)
+**ArXiv:** 2612.50651 [[page](https://arxiv.org/abs/2612.50651)] [[pdf](https://arxiv.org/pdf/2612.50651.pdf)]
 
-**Authors:** Fance Wei, Yanan He, Zhetong Yan, ..., Pei An, Jiaqi Yang
+**Authors:** Xuji Zhang
 
-**Abstract:** Feed-forward Gaussian Splatting enables efficient surface reconstruction from sparse views, yet the geometry of its predicted primitives remains ambiguous under rendering-driven supervision. Specifically, distinct primitive configurations can produce similar renderings, as geometric errors can be compensated for by adjustments to appearance parameters. To resolve this ambiguity, we propose CoSplat, a feed-forward 2DGS framework that explicitly constrains surfel geometry. We first introduce Geometry-Calibrated Normal Supervision to directly regularize primitive orientations and mitigate geometric drift caused by geometry-appearance compensation. Since local normal constraints are insufficient to recover globally coherent geometry from sparse views, we further propose Confidence-Guided Tangent-Plane Depth Propagation, which translates reliable local orientations into surface-aligned depth hypotheses and validates them using multi-view geometric evidence, thereby promoting globally coherent surface reconstruction. Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference. Zero-shot evaluations on DTU, BlendedMVS, and ETH3D further demonstrate strong cross-dataset generalization.
+**Abstract:** Memory-augmented robotic policies perform well on standard manipulation benchmarks, yet their ability to maintain task memory under varying execution tempos remains limited. To quantify this behavior, we introduce RoboMME-Tempo, a simulated benchmark spanning 16 RoboMME tasks across 17 controlled timing conditions that varies execution cadence while preserving task event order and scripted progression, enabling direct tests of event memory against temporal shortcuts. Evaluating eight manipulation systems reveals severe degradation in leading time-indexed policies under tempo shifts, whereas filtering or retiming perturbed memory inputs recovers most of the lost accuracy and an oracle reference stays stable, pointing to the memory interface as a primary failure source. Diagnostic probes further show that (i) time-indexed memory relies heavily on clock-reading shortcuts, and (ii) elongated execution horizons evict early task evidence from fixed-capacity history buffers. To address both mechanisms, we propose Time-Decoupled State Graph (TDSG), which represents memory as a discrete node on a task state graph rather than a time-indexed buffer and advances state transitions with a two-frame visual judge receiving no timestamps or video clips. On RoboMME-Tempo, TDSG lifts the time-indexed $π_{0.5}$ baseline (FrameSamp+Modul) from 31.86% to 64.39% (retaining 97.7% of its standard-tempo success), while also raising standard 800-episode RoboMME success from 46.38% to 67.13%.
 
-**Comment:** Criterion 6: CoSplat introduces geometry-calibrated normal supervision and confidence-guided tangent-plane depth propagation for sparse-view Gaussian surface reconstruction, achieving state-of-the-art accuracy among feed-forward Gaussian methods on DTU.
+**Comment:** Criterion 7: RoboMME-Tempo benchmarks robotic manipulation memory across 16 tasks and 17 timing conditions, while the proposed Time-Decoupled State Graph improves success under tempo shifts from 31.86% to 64.39%.
 
 **Relevance:** 10
-Back to [[topic](#topic-6)] [[top](#topics)]
+Back to [[topic](#topic-7)] [[top](#topics)]
 
-<a id="6009-city-mesh3r-v2-efficient-and-high-quality-city-scale-3d-mesh-reconstruction"></a>
+<a id="7004-physical-rsi-gym-an-evaluation-framework-for-physical-recursive-self-improvement"></a>
 
-### 6009\. [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892)
-**ArXiv:** 2612.48892 [[page](https://arxiv.org/abs/2612.48892)] [[pdf](https://arxiv.org/pdf/2612.48892.pdf)]
+### 7004\. [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975)
+**ArXiv:** 2612.50975 [[page](https://arxiv.org/abs/2612.50975)] [[pdf](https://arxiv.org/pdf/2612.50975.pdf)]
 
-**Authors:** Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha
+**Authors:** Fan Yang, Junsong Wu, Yihui Cai, ..., Jun Wang, Shangding Gu
 
-**Abstract:** High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geometry merging. However, these methods often produce irregular mesh surfaces and structural distortions that limit their suitability for downstream simulation applications. In this paper, we propose a novel mesh optimization framework based on a three-stage hybrid optimization strategy that jointly improves convergence, geometric fidelity, and surface regularity while preserving fine-grained urban details. We further introduce a detail-aware surface regularization loss that suppresses local mesh artifacts, including noise and geometric distortions. City-Mesh3R-v2 also enhances the scalability of city-scale reconstruction through boundary-aware partition optimization, which stabilizes mesh refinement. Experiments on large-scale urban reconstruction benchmarks demonstrate that City-Mesh3R-v2 achieves higher geometric accuracy and superior mesh quality than the compared state-of-the-art city-scale reconstruction methods. The proposed frozen boundary support band enables up to a 3$\times$ speedup in mesh refinement relative to City-Mesh3R, while the complete pipeline achieves the lowest average end-to-end runtime to reconstruct the mesh surface from the sparse SFM, among the evaluated methods. These results highlight the effectiveness of City-Mesh3R-v2 for scalable, efficient, and simulation-ready city-scale 3D mesh reconstruction.
+**Abstract:** Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement. In this paper, we introduce Physical RSI Gym, a unified framework that decouples physical RSI methods from their supporting infrastructure. This decoupling enables us to integrate seven physical RSI methods and three robotic benchmarks into Physical RSI Gym while preserving each method's native execution and self-improvement logic. We further establish a unified evaluation protocol to characterize the gain, sustainability, and instability of self-improvement. Across tasks, we evaluate capability retention and distinguish the effects of prior experience on initial performance and subsequent improvement. Our empirical study reveals that agents with similar improvement gains differ substantially in sustaining further progress. Moreover, 66.7\% of multi-update trajectories experience performance regressions. Across tasks, forgetting is 2.6 times as prevalent as overfitting. In 83.0\% of cases with positive capability transfer, the initial advantage shrinks during target-task adaptation. These findings highlight the gap between task-specific improvement and continual capability accumulation in physical RSI.
 
-**Comment:** Criterion 6: City-Mesh3R-v2 introduces three-stage hybrid mesh optimization, detail-aware surface regularization, and boundary-aware partition optimization for city-scale multi-view 3D reconstruction, achieving superior geometric accuracy and up to 3× faster mesh refinement.
-
-**Relevance:** 8
-Back to [[topic](#topic-6)] [[top](#topics)]
-
-<a id="6010-lightning-gs-geometry-guided-lidar-camera-3d-gaussian-splatting-for-novel-view-synthesis"></a>
-
-### 6010\. [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734)
-**ArXiv:** 2612.48734 [[page](https://arxiv.org/abs/2612.48734)] [[pdf](https://arxiv.org/pdf/2612.48734.pdf)]
-
-**Authors:** Yang Liu, Ran Yang, Liuzhao Li, Xiang Gao
-
-**Abstract:** 3D Gaussian splatting (3DGS) enables photorealistic scene reconstruction and real-time rendering of novel views. Conventional 3DGS pipelines typically rely on computationally expensive structure from motion to estimate camera poses and initialize scene geometry. LiDAR-camera systems, however, can directly leverage existing trajectories and point clouds for initialization. Even with accurate initialization, photometric optimization can move Gaussians away from measured surfaces to compensate for errors in supervision or sensor alignment. To address this problem, we introduce Lightning-GS, an offline 3DGS framework that uses LiDAR geometry throughout reconstruction. First, we adapt Gaussian sampling to local surface geometry and impose direction-dependent bounds on center displacement. Second, the framework projects the map into training views to correct semantic masks and exclude occluded points from depth supervision. Third, spatiotemporal self-calibration accounts for shared extrinsic and timing errors as well as frame-specific trajectory errors. Extensive experiments on public datasets and real-world data collected across diverse platforms demonstrate that Lightning-GS achieves higher-quality novel-view synthesis with improved surface coverage and geometric consistency.
-
-**Comment:** Criterion 6: Lightning-GS introduces geometry-guided Gaussian Splatting with adaptive Gaussian sampling, constrained center displacement, and spatiotemporal self-calibration to improve reconstruction quality and geometric consistency.
-
-**Relevance:** 8
-Back to [[topic](#topic-6)] [[top](#topics)]
-
----
-<a id="7002-memi-reverse-engineering-what-robots-should-remember"></a>
-
-### 7002\. [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606)
-**ArXiv:** 2612.48606 [[page](https://arxiv.org/abs/2612.48606)] [[pdf](https://arxiv.org/pdf/2612.48606.pdf)]
-
-**Authors:** Sooyoung Ryu, Yinpei Dai, Yilun Du, Chelsea Finn, Yuejiang Liu
-
-**Abstract:** Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.
-
-**Comment:** Criterion 7: MEMI introduces a self-improving robot memory framework that infers memory targets from demonstrations and iteratively refines reasoning-model prompts through prediction errors, achieving 99.4% success on RoboMME when paired with a low-level controller.
+**Comment:** Criterion 7: Physical RSI Gym integrates seven robotic self-improvement methods and three robotic benchmarks into a unified evaluation framework, revealing that 66.7% of multi-update trajectories experience performance regressions.
 
 **Relevance:** 10
 Back to [[topic](#topic-7)] [[top](#topics)]
